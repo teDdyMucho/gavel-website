@@ -1,0 +1,39 @@
+
+/* Only standard CSS is allowed here! */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  transition: color 0.3s;
+  background: #f9fafb;
+  color: #111827;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+/* Example form container */
+.form-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.text-primary {
+  color: #0ea5e9;
+}
+
+.text-error {
+  color: #dc2626;
+}
+
+.text-success {
+  color: #10b981;
+}
+

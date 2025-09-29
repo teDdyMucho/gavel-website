@@ -1,0 +1,11 @@
+/* Import Tailwind CSS */
+@import './tailwind.css';
+
+/* Import custom styles */
+@import './styles.css';
+
+/* Import background styles */
+@import './background.css';
+
+/* The actual Tailwind directives are in tailwind-directives.css */
+/* They are imported in the main.tsx file */

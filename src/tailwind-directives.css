@@ -1,0 +1,7 @@
+/* stylelint-disable */
+/* postcss-custom-properties: false */
+/* Tailwind directives below: these are handled by PostCSS and should be ignored by linters */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+/* stylelint-enable */

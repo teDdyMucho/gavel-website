@@ -1,0 +1,6 @@
+/* This file is a copy of tailwind-directives.css but with the directives commented out */
+/* It's used to prevent CSS linting errors in the IDE */
+
+/* @tailwind base; */
+/* @tailwind components; */
+/* @tailwind utilities; */
